@@ -8,6 +8,7 @@ spring:
     config:
       server:
         git:
-          uri: https://github.com/kiaraalburqueque-stack/config-repo
+          uri: https://github.com/kiaraalburqueque-stack/Lab14Web
+          search-paths: config-repo
           default-label: main
           clone-on-start: true
